@@ -1,0 +1,15 @@
+name: DBProvider
+version: '${version}'
+
+main: fr.jessee.dBProvider.DBProvider
+api-version: '26.1.2'
+load: POSTWORLD
+description: Fournisseur de base de données pour les autres plugins.
+author: "Jessee_Dantonio"
+
+commands:
+  dbprovider:
+    description: db command
+    usage: /dbprovider
+    defaults: op
+    aliases: [db]
