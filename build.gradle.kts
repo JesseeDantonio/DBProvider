@@ -3,8 +3,7 @@ plugins {
 }
 
 subprojects {
-    apply(plugin = "java")
-    group = "fr.jessee.dbprovider"
+    apply(plugin = "java-library")
     group = "fr.jessee.dBProvider"
     version = "1.0.0"
 
